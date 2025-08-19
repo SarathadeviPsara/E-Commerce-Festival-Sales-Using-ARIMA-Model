@@ -4,8 +4,4 @@ Using Streamlit and ARIMA, a Festival Shopping Assistant was created that foreca
 
 Purpose of project:
 
-*use ARIMA to forecast trends in product prices during festivals.
-*Assist consumers in finding the greatest festival offers.
-*To offer astute product suggestions according to category and price.
-*To assist companies in examining patterns of seasonal demand.
-*use Streamlit to develop an interactive and intuitive shopping assistant.
+The goal of this project is to use ARIMA to look at and predict the prices of products during festivals, while also giving shoppers smart suggestions and businesses information about how demand changes during the year.
